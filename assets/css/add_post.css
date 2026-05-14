@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo h2 {
+  color: #6366f1;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Right side */
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.username {
+  font-size: 14px;
+  color: #444;
+}
+
+.logout-btn a {
+  padding: 6px 14px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  color: #333;
+}
+
+.logout-btn a:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.main {
+  display: flex;
+}
+
+/* SIDEBAR */
+.side-bar {
+  height: calc(100vh - 60px);
+  width: 15%;
+  background: #ffffff;
+  border-right: 1px solid #eee;
+  padding: 20px;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.side-bar:hover {
+  box-shadow: 6px 0 20px rgba(0, 0, 0, 0.06);
+}
+
+.my-post,
+.add-post,.dashboard {
+  margin-bottom: 10px;
+}
+
+.my-post a,
+.add-post a, .dashboard a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.my-post i,
+.add-post i, .dashboard i {
+  font-size: 18px;
+}
+
+.my-post a:hover,
+.add-post a:hover, .dashboard a:hover {
+  background: rgba(99, 102, 241, 0.08);
+  color: #6366f1;
+}
+
+
+/* CONTAINER (FORM AREA) */
+.container {
+  width: 85%;
+  padding: 30px;
+}
+
+/* HEADING */
+.container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* FORM CARD */
+.container form {
+  background: #f9fafb;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  max-width: 750px;
+}
+
+/* FORM GROUP */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABEL */
+.form-group label {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* INPUT + SELECT */
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+}
+
+/* TEXTAREA (BIG CONTENT BOX 🔥) */
+.form-group textarea {
+  min-height: 180px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  resize: vertical;
+  outline: none;
+}
+
+/* FOCUS EFFECT (same theme) */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+/* FILE INPUT */
+.file-input {
+  padding: 10px;
+  border: 1px dashed #ccc;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+/* BUTTON */
+.submit-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.submit-btn:hover {
+  background: #4f46e5;
+}

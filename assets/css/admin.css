@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo h2 {
+  color: #6366f1;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Right side container */
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Username */
+.username {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Logout button */
+.logout-btn a {
+  padding: 6px 14px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  color: #333;
+  display: inline-block;
+}
+
+.logout-btn a:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+/* Side-bar */
+.side-bar {
+  height: 100vh;
+  width: 15%;
+  background: #ffffff;
+  border-right: 1px solid #eee;
+  padding: 20px;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.side-bar:hover {
+  box-shadow: 6px 0 20px rgba(0, 0, 0, 0.06);
+}
+
+.my-post,
+.add-post,.dashboard {
+  margin-bottom: 10px;
+}
+
+.my-post a,
+.add-post a, .dashboard a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.my-post i,
+.add-post i, .dashboard i {
+  font-size: 18px;
+}
+
+.my-post a:hover,
+.add-post a:hover, .dashboard a:hover {
+  background: rgba(99, 102, 241, 0.08);
+  color: #6366f1;
+}

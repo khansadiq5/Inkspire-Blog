@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+/* CONTAINER (FORM AREA) */
+.container {
+  width: 85%;
+  padding: 30px;
+}
+
+/* HEADING */
+.container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+.back {
+    text-decoration: none;
+    transition: all 0.3s ease;
+    color: #6366f1;
+}
+.back:hover{
+    color: #4f46e5;
+    text-decoration: underline;
+}
+
+/* FORM CARD */
+.container form {
+  background: #f9fafb;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  max-width: 750px;
+}
+
+/* FORM GROUP */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABEL */
+.form-group label {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* INPUT + SELECT */
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+}
+
+/* TEXTAREA (BIG CONTENT BOX 🔥) */
+.form-group textarea {
+  min-height: 180px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  resize: vertical;
+  outline: none;
+}
+
+/* FOCUS EFFECT (same theme) */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+/* FILE INPUT */
+.file-input {
+  padding: 10px;
+  border: 1px dashed #ccc;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+/* BUTTON */
+.submit-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.submit-btn:hover {
+  background: #4f46e5;
+}
